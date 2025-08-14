@@ -1,0 +1,42 @@
+{
+    "users": {
+        "testuser": "password123",
+        "Dan": "1234"
+    },
+    "carreras_running": {
+        "testuser": [
+            {
+                "nombre": "Marat\u00f3n de la Ciudad",
+                "fecha": "2025-05-15",
+                "distancia": 42.2,
+                "tiempo_terminado": "3:45:00"
+            },
+            {
+                "nombre": "Media Marat\u00f3n Costa",
+                "fecha": "2025-09-20",
+                "distancia": 21.1,
+                "tiempo_terminado": "1:35:00"
+            }
+        ],
+        "Dan": [
+            {
+                "nombre": "Carrera Teo",
+                "fecha": "2025-08-31",
+                "distancia": 5,
+                "tiempo_terminado": "00:00:00"
+            }
+        ]
+    },
+    "carreras_f1": [
+        {
+            "nombre_gp": "Gran Premio de M\u00f3naco",
+            "circuito": "Circuit de Monaco",
+            "fecha": "2025-05-25"
+        },
+        {
+            "nombre_gp": "Gran Premio de Gran Breta\u00f1a",
+            "circuito": "Silverstone Circuit",
+            "fecha": "2025-07-06"
+        }
+    ]
+}
